@@ -8,8 +8,8 @@
     "table": [
       {
         "citations": {
-          "all": 3323,
-          "since_2021": 3174
+          "all": 3392,
+          "since_2021": 3241
         }
       },
       {
@@ -40,7 +40,7 @@
       },
       {
         "year": 2022,
-        "citations": 455
+        "citations": 454
       },
       {
         "year": 2023,
@@ -48,15 +48,15 @@
       },
       {
         "year": 2024,
-        "citations": 585
+        "citations": 587
       },
       {
         "year": 2025,
-        "citations": 604
+        "citations": 598
       },
       {
         "year": 2026,
-        "citations": 650
+        "citations": 722
       }
     ]
   },
@@ -68,7 +68,7 @@
       "author": "JE Moore, MJ Purcaro, HE Pratt, CB Epstein, N Shoresh, J Adrian, T Kawli, ...",
       "publication": "Nature 583 (7818), 699-710, 2020",
       "cited_by": {
-        "value": 2521
+        "value": 2578
       },
       "year": "2020"
     },
@@ -79,7 +79,7 @@
       "author": "MP Snyder, TR Gingeras, JE Moore, Z Weng, MB Gerstein, B Ren, ...",
       "publication": "Nature 583 (7818), 693-698, 2020",
       "cited_by": {
-        "value": 210
+        "value": 211
       },
       "year": "2020"
     },
@@ -90,7 +90,7 @@
       "author": "YHE Hsiao, JH Bahn, Y Yang, X Lin, S Tran, EW Yang, ...",
       "publication": "Genome research 28 (6), 812-823, 2018",
       "cited_by": {
-        "value": 175
+        "value": 176
       },
       "year": "2018"
     },
@@ -123,7 +123,7 @@
       "author": "TW Chan, T Fu, JH Bahn, HI Jun, JH Lee, <strong>G Quinones-Valdez</strong>, C Cheng, ...",
       "publication": "Genome biology 21 (1), 268, 2020",
       "cited_by": {
-        "value": 58
+        "value": 59
       },
       "year": "2020"
     },
@@ -134,7 +134,7 @@
       "author": "R Zheng, M Dunlap, GOM Bobkov, C Gonzalez-Figueroa, KJ Patel, J Lyu, ...",
       "publication": "Molecular cell 84 (11), 2087-2103. e8, 2024",
       "cited_by": {
-        "value": 54
+        "value": 57
       },
       "year": "2024"
     },
@@ -145,9 +145,20 @@
       "author": "Z Liu, <strong>G Quinones-Valdez</strong>, T Fu, E Huang, M Choudhury, F Reese, ...",
       "publication": "Genome Biology 24 (1), 171, 2023",
       "cited_by": {
-        "value": 29
+        "value": 30
       },
       "year": "2023"
+    },
+    {
+      "title": "Splicing-specific transcriptome-wide association uncovers genetic mechanisms for schizophrenia",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:_kc_bZDykSQC",
+      "authors": "JL Hervoso, K Amoah, J Dodson, M Choudhury, A Bhattacharya, ...",
+      "author": "JL Hervoso, K Amoah, J Dodson, M Choudhury, A Bhattacharya, ...",
+      "publication": "The American Journal of Human Genetics 111 (8), 1573-1587, 2024",
+      "cited_by": {
+        "value": 20
+      },
+      "year": "2024"
     },
     {
       "title": "scAllele: a versatile tool for the detection and analysis of variants in scRNA-seq",
@@ -161,24 +172,13 @@
       "year": "2022"
     },
     {
-      "title": "Splicing-specific transcriptome-wide association uncovers genetic mechanisms for schizophrenia",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:_kc_bZDykSQC",
-      "authors": "JL Hervoso, K Amoah, J Dodson, M Choudhury, A Bhattacharya, ...",
-      "author": "JL Hervoso, K Amoah, J Dodson, M Choudhury, A Bhattacharya, ...",
-      "publication": "The American Journal of Human Genetics 111 (8), 1573-1587, 2024",
-      "cited_by": {
-        "value": 19
-      },
-      "year": "2024"
-    },
-    {
       "title": "Long-read RNA-seq demarcates cis- and trans-directed alternative RNA splicing",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:YOwf2qJgpHMC",
       "authors": "<strong>G Quinones-Valdez</strong>, K Amoah, X Xiao",
       "author": "<strong>G Quinones-Valdez</strong>, K Amoah, X Xiao",
       "publication": "Nature Communications 16 (1), 9603, 2025",
       "cited_by": {
-        "value": 15
+        "value": 16
       },
       "year": "2025"
     },
@@ -188,6 +188,17 @@
       "authors": "AJ King, K Amoah, L Zhang, JH Bahn, RM Barney, <strong>G Quinones-Valdez</strong>, ...",
       "author": "AJ King, K Amoah, L Zhang, JH Bahn, RM Barney, <strong>G Quinones-Valdez</strong>, ...",
       "publication": "Genome Research, 2026.02. 13.705796, 2026",
+      "cited_by": {
+        "value": 3
+      },
+      "year": "2026"
+    },
+    {
+      "title": "The Encyclopedia of DNA Elements",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:IWHjjKOFINEC",
+      "authors": "ENCODE Project Consortium",
+      "author": "ENCODE Project Consortium",
+      "publication": "bioRxiv, 2026",
       "cited_by": {
         "value": 2
       },
@@ -209,18 +220,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:qUcmZB5y_30C",
       "authors": "R Zheng, <strong>G Quinones-Valdez</strong>, X Xiao, C Cheng",
       "author": "R Zheng, <strong>G Quinones-Valdez</strong>, X Xiao, C Cheng",
-      "publication": "STAR protocols 7 (4), 104931, 2026",
-      "cited_by": {
-        "value": 0
-      },
-      "year": "2026"
-    },
-    {
-      "title": "The Encyclopedia of DNA Elements",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Un02rhgAAAAJ&pagesize=100&citation_for_view=Un02rhgAAAAJ:IWHjjKOFINEC",
-      "authors": "ENCODE Project Consortium",
-      "author": "ENCODE Project Consortium",
-      "publication": "bioRxiv, 2026",
+      "publication": "STAR protocols 7 (4), 2026",
       "cited_by": {
         "value": 0
       },
