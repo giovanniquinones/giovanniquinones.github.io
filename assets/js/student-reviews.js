@@ -17,6 +17,7 @@
   let current = 0;
   let isPlaying = !reducedMotion;
   let timer;
+  const visibleCount = window.matchMedia("(max-width: 600px)").matches ? 3 : 4;
 
   carousel.classList.add("is-enhanced");
   controls.hidden = false;
@@ -24,8 +25,10 @@
   const show = (index) => {
     current = (index + cards.length) % cards.length;
     cards.forEach((card, cardIndex) => {
-      card.hidden = cardIndex !== current;
-      card.classList.toggle("is-current", cardIndex === current);
+      const offset = (cardIndex - current + cards.length) % cards.length;
+      const isVisible = offset < Math.min(visibleCount, cards.length);
+      card.hidden = !isVisible;
+      card.classList.toggle("is-current", offset === 0);
     });
     count.textContent = String(current + 1);
     progress.style.transform = `scaleX(${(current + 1) / cards.length})`;

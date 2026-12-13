@@ -15,7 +15,7 @@
         </blockquote>
         <figcaption>
           <span class="student-reviews__theme">{{ review.theme | escape }}</span>
-          <span class="student-reviews__attribution">Anonymous course evaluation</span>
+          <span class="student-reviews__attribution"><time datetime="{{ review.date | escape }}">{{ review.date | date: "%B %-d, %Y" }}</time> · {{ review.workshop | escape }}</span>
         </figcaption>
       </figure>
       {% endfor %}

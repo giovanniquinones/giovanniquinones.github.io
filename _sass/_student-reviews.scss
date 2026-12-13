@@ -17,7 +17,7 @@
 
 .student-reviews__intro {
   max-width: 46em;
-  margin: 0 auto 1.5em;
+  margin: 0 auto 1em;
   text-align: center;
 
   h2 {
@@ -48,23 +48,46 @@
 
 .student-reviews__stage {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(17em, 1fr));
-  gap: 1em;
-  max-width: 58em;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75em 0.9em;
+  max-width: 62em;
   margin: 0 auto;
 }
 
 .student-reviews__card {
   position: relative;
   min-width: 0;
-  min-height: 14em;
   margin: 0;
-  padding: clamp(1.4em, 3vw, 2.2em);
-  overflow: hidden;
-  border: 1px solid rgba(35, 61, 73, 0.1);
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 8px 22px rgba(35, 61, 73, 0.08);
+  padding: 1.15em 1.3em 1.25em;
+  border: 2px solid #31515c;
+  border-radius: 2em 2em 2em 1.1em;
+  background: #fffefb;
+  box-shadow: 3px 4px 0 rgba(35, 61, 73, 0.14);
+
+  &::before,
+  &::after {
+    position: absolute;
+    left: 1.65em;
+    display: block;
+    border: 2px solid #31515c;
+    border-radius: 50%;
+    background: #fffefb;
+    content: "";
+    pointer-events: none;
+  }
+
+  &::before {
+    bottom: -0.75em;
+    width: 0.8em;
+    height: 0.8em;
+  }
+
+  &::after {
+    bottom: -1.35em;
+    left: 1.25em;
+    width: 0.42em;
+    height: 0.42em;
+  }
 
   &[hidden] {
     display: none !important;
@@ -72,12 +95,12 @@
 
   blockquote {
     position: relative;
-    margin: 0 0 1.35em;
+    margin: 0 0 0.85em;
     padding: 0;
     border: 0;
     color: #29434e;
-    font-size: 1.08em;
-    line-height: 1.65;
+    font-size: 0.98em;
+    line-height: 1.5;
 
     p {
       margin: 0;
@@ -96,10 +119,10 @@
 
 .student-reviews__spark {
   display: block;
-  height: 0.65em;
+  height: 0.45em;
   color: #d49b37;
   font-family: Georgia, serif;
-  font-size: 3.8em;
+  font-size: 2.8em;
   line-height: 1;
 }
 
@@ -195,15 +218,17 @@
 .student-reviews__carousel.is-enhanced {
   .student-reviews__stage {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 46em;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75em 0.9em;
+    max-width: 62em;
   }
 
   .student-reviews__card {
-    grid-area: 1 / 1;
-    min-height: 17em;
-    align-content: center;
-    animation: review-arrive 380ms ease both;
+    animation: review-arrive 300ms ease both;
+
+    &:nth-child(4n + 2) { animation-delay: 45ms; }
+    &:nth-child(4n + 3) { animation-delay: 90ms; }
+    &:nth-child(4n + 4) { animation-delay: 135ms; }
   }
 }
 
@@ -215,8 +240,17 @@
 @media (max-width: 600px) {
   .student-reviews {
     margin: 2em 0;
-    padding: 1.3em;
+    padding: 1.15em;
     border-radius: 14px;
+  }
+
+  .student-reviews__carousel.is-enhanced .student-reviews__stage {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.8em;
+  }
+
+  .student-reviews__stage {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .student-reviews__controls {
