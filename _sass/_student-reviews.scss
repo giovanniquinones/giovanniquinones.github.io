@@ -1,0 +1,250 @@
+/* ==========================================================================
+   STUDENT REVIEW CAROUSEL
+   ========================================================================== */
+
+.student-reviews {
+  position: relative;
+  margin: 3em 0;
+  padding: clamp(1.5em, 4vw, 3em);
+  overflow: hidden;
+  border: 1px solid rgba(38, 67, 78, 0.12);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 95% 5%, rgba(232, 183, 92, 0.2), transparent 13em),
+    linear-gradient(135deg, #f3f8f7, #f8f7f1);
+  box-shadow: 0 16px 42px rgba(28, 54, 64, 0.08);
+}
+
+.student-reviews__intro {
+  max-width: 46em;
+  margin: 0 auto 1.5em;
+  text-align: center;
+
+  h2 {
+    margin: 0.15em 0 0.45em;
+    padding: 0;
+    border: 0;
+    color: #233d49;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+    color: #536871;
+  }
+}
+
+.student-reviews__eyebrow {
+  margin: 0;
+  color: #397c70;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  span {
+    color: #d49b37;
+  }
+}
+
+.student-reviews__stage {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17em, 1fr));
+  gap: 1em;
+  max-width: 58em;
+  margin: 0 auto;
+}
+
+.student-reviews__card {
+  position: relative;
+  min-width: 0;
+  min-height: 14em;
+  margin: 0;
+  padding: clamp(1.4em, 3vw, 2.2em);
+  overflow: hidden;
+  border: 1px solid rgba(35, 61, 73, 0.1);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 8px 22px rgba(35, 61, 73, 0.08);
+
+  &[hidden] {
+    display: none !important;
+  }
+
+  blockquote {
+    position: relative;
+    margin: 0 0 1.35em;
+    padding: 0;
+    border: 0;
+    color: #29434e;
+    font-size: 1.08em;
+    line-height: 1.65;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45em 0.8em;
+    color: #63777c;
+    font-size: 0.78em;
+  }
+}
+
+.student-reviews__spark {
+  display: block;
+  height: 0.65em;
+  color: #d49b37;
+  font-family: Georgia, serif;
+  font-size: 3.8em;
+  line-height: 1;
+}
+
+.student-reviews__theme {
+  padding: 0.3em 0.75em;
+  border-radius: 99px;
+  background: #e7f1ee;
+  color: #2f7167;
+  font-weight: 700;
+}
+
+.student-reviews__attribution {
+  font-style: italic;
+}
+
+.student-reviews__controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  max-width: 58em;
+  margin: 1.25em auto 0;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.student-reviews__button,
+.student-reviews__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  min-height: 2.75em;
+  padding: 0.55em 0.9em;
+  border: 1px solid rgba(35, 61, 73, 0.18);
+  border-radius: 99px;
+  background: #fff;
+  color: #29434e;
+  cursor: pointer;
+  font-size: 0.9em;
+  font-weight: 650;
+  transition: background-color 160ms ease, transform 160ms ease;
+
+  &:hover {
+    transform: translateY(-1px);
+    background: #e7f1ee;
+  }
+
+  &:focus-visible {
+    outline: 3px solid #d49b37;
+    outline-offset: 3px;
+  }
+}
+
+.student-reviews__toggle {
+  min-width: 2.75em;
+  padding-right: 0.8em;
+  padding-left: 0.8em;
+}
+
+.student-reviews__progress-wrap {
+  width: min(9em, 22vw);
+  text-align: center;
+}
+
+.student-reviews__count {
+  margin-bottom: 0.4em;
+  color: #536871;
+  font-size: 0.78em;
+  font-variant-numeric: tabular-nums;
+}
+
+.student-reviews__progress {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: rgba(47, 113, 103, 0.16);
+
+  span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    transform: scaleX(0.05);
+    transform-origin: left center;
+    border-radius: inherit;
+    background: #397c70;
+    transition: transform 350ms ease;
+  }
+}
+
+.student-reviews__carousel.is-enhanced {
+  .student-reviews__stage {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 46em;
+  }
+
+  .student-reviews__card {
+    grid-area: 1 / 1;
+    min-height: 17em;
+    align-content: center;
+    animation: review-arrive 380ms ease both;
+  }
+}
+
+@keyframes review-arrive {
+  from { opacity: 0; transform: translateY(10px) rotate(-0.4deg); }
+  to { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
+@media (max-width: 600px) {
+  .student-reviews {
+    margin: 2em 0;
+    padding: 1.3em;
+    border-radius: 14px;
+  }
+
+  .student-reviews__controls {
+    gap: 0.5em;
+  }
+
+  .student-reviews__button,
+  .student-reviews__toggle {
+    padding-right: 0.65em;
+    padding-left: 0.65em;
+  }
+
+  .student-reviews__button span {
+    display: none;
+  }
+
+  .student-reviews__progress-wrap {
+    flex: 1;
+    width: auto;
+    max-width: 8em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .student-reviews__card,
+  .student-reviews__button,
+  .student-reviews__progress span {
+    animation: none !important;
+    transition: none !important;
+  }
+}

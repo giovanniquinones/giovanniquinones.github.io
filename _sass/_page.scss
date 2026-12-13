@@ -898,18 +898,44 @@
     display: inline-block;
   }
 
+  .software-card__icon-slot {
+    display: flex;
+    flex: 0 0 clamp(140px, 18vw, 180px);
+    align-items: center;
+    justify-content: center;
+    width: clamp(140px, 18vw, 180px);
+    height: 150px;
+  }
+
   .software-card__icon {
     width: clamp(140px, 18vw, 180px);
     height: auto;
     flex: 0 0 auto;
     border-radius: 10px;
     box-shadow: 0 4px 9px rgba(18, 58, 76, 0.18);
-    margin-left: auto;
-    object-fit: contain;
   }
 
   .software-card p {
     margin-bottom: 0.65rem;
+  }
+
+  .software-card__role {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.2rem 0.6rem;
+    border: 1px solid rgba(35, 100, 128, 0.22);
+    border-radius: 999px;
+    background: #e9f5f2;
+    color: #1e6357;
+    font-size: 0.88em;
+
+    strong {
+      color: #52766e;
+      font-size: 0.78em;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
   }
 
   .software-tags {

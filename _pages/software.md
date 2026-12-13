@@ -27,8 +27,8 @@ author_profile: true
   <div class="software-grid">
 
     <article class="software-card">
-      <h3 class="software-card__title"><span class="software-card__name">CryEx</span><img class="software-card__icon" src="{{ '/images/cryex_icon.jpg' | relative_url }}" alt="CryEx icon" /></h3>
-      <p><strong>Role:</strong> Lead developer</p>
+      <h3 class="software-card__title"><span class="software-card__name">CryEx</span><span class="software-card__icon-slot"><img class="software-card__icon" src="{{ '/images/cryex_icon.jpg' | relative_url }}" alt="CryEx icon" /></span></h3>
+      <p class="software-card__role"><strong>Role:</strong> Lead developer</p>
       <p>CryEx is a Python pipeline for identifying and quantifying cryptic and annotated exons from RNA-seq data. It uses StringTie for transcript assembly and supports splice junction analysis, exon inclusion quantification, and differential splicing analysis. Available on GitHub and PyPI.</p>
       <ul class="software-tags">
         <li>RNA-seq</li>
@@ -40,8 +40,8 @@ author_profile: true
     </article>
 
     <article class="software-card">
-      <h3 class="software-card__title"><span class="software-card__name">isoLASER</span><img class="software-card__icon" src="{{ '/images/isoLASER_icon.png' | relative_url }}" alt="isoLASER icon" /></h3>
-      <p><strong>Role:</strong> Lead developer</p>
+      <h3 class="software-card__title"><span class="software-card__name">isoLASER</span><span class="software-card__icon-slot"><img class="software-card__icon" src="{{ '/images/isoLASER_icon.png' | relative_url }}" alt="isoLASER icon" /></span></h3>
+      <p class="software-card__role"><strong>Role:</strong> Lead developer</p>
       <p>isoLASER performs variant calling, haplotyping, and allele-specific splicing analysis in long-read RNA-sequencing data. This one-stop solution enables classification of genetically regulated splicing events, revealing transcriptome-wide regulation patterns and disease-relevant isoform regulation, including the HLA gene family and Alzheimer's disease risk genes. Built in Python and available on GitHub and PyPI.</p>
       <ul class="software-tags">
         <li>Long-read RNA-seq</li>
@@ -53,8 +53,8 @@ author_profile: true
     </article>
 
     <article class="software-card">
-      <h3 class="software-card__title"><span class="software-card__name">scAllele</span><img class="software-card__icon" src="{{ '/images/scAllele_icon.png' | relative_url }}" alt="scAllele icon" /></h3>
-      <p><strong>Role:</strong> Lead developer</p>
+      <h3 class="software-card__title"><span class="software-card__name">scAllele</span><span class="software-card__icon-slot"><img class="software-card__icon" src="{{ '/images/scAllele_icon.png' | relative_url }}" alt="scAllele icon" /></span></h3>
+      <p class="software-card__role"><strong>Role:</strong> Lead developer</p>
       <p>scAllele is an integrative tool that performs high-confidence calls of small variants in single-cell RNA-sequencing data. It also enables allele-specific splicing analysis, a feature not previously used at single-cell resolution, allowing identification of cell-type and cancer-specific splicing regulation in our studies. Built in Python and available on GitHub and PyPI.</p>
       <ul class="software-tags">
         <li>scRNA-seq</li>
@@ -66,8 +66,8 @@ author_profile: true
     </article>
 
     <article class="software-card">
-      <h3 class="software-card__title"><span class="software-card__name">L-GIREMI</span><img class="software-card__icon" src="{{ '/images/L-Giremi_icon.png' | relative_url }}" alt="L-GIREMI icon" /></h3>
-      <p><strong>Role:</strong> Contributor</p>
+      <h3 class="software-card__title"><span class="software-card__name">L-GIREMI</span><span class="software-card__icon-slot"><img class="software-card__icon" src="{{ '/images/L-Giremi_icon.png' | relative_url }}" alt="L-GIREMI icon" /></span></h3>
+      <p class="software-card__role"><strong>Role:</strong> Contributor</p>
       <p>L-GIREMI uses a robust statistical approach based on mutual information for detecting A-to-I RNA editing in long-read RNA sequencing data, unveiling insights about the distribution of editing sites on individual RNA molecules. Built in Python and available on GitHub.</p>
       <ul class="software-tags">
         <li>RNA editing</li>
@@ -79,7 +79,7 @@ author_profile: true
     </article>
 
     <article class="software-card">
-      <h3 class="software-card__title"><span class="software-card__name">BEAPR</span><img class="software-card__icon" src="{{ '/images/BEAPR_icon.png' | relative_url }}" alt="BEAPR icon" /></h3>
+      <h3 class="software-card__title"><span class="software-card__name">BEAPR</span><span class="software-card__icon-slot"><img class="software-card__icon" src="{{ '/images/BEAPR_icon.png' | relative_url }}" alt="BEAPR icon" /></span></h3>
       <p><strong>Role:</strong> Contributor</p>
       <p>BEAPR identifies allele-specific binding events in eCLIP-seq data to functionally characterize genetic variants. By modeling crosslinking-induced sequence propensity and variation between replicated experiments, BEAPR achieves high-accuracy calls and identifies clinically relevant variants. Built in C++ and R and available on GitHub.</p>
       <ul class="software-tags">
