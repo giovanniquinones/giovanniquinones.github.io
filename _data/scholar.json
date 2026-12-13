@@ -8,8 +8,8 @@
     "table": [
       {
         "citations": {
-          "all": 3410,
-          "since_2021": 3258
+          "all": 3415,
+          "since_2021": 3263
         }
       },
       {
@@ -36,7 +36,7 @@
       },
       {
         "year": 2021,
-        "citations": 388
+        "citations": 387
       },
       {
         "year": 2022,
@@ -44,11 +44,11 @@
       },
       {
         "year": 2023,
-        "citations": 492
+        "citations": 493
       },
       {
         "year": 2024,
-        "citations": 587
+        "citations": 588
       },
       {
         "year": 2025,
@@ -56,7 +56,7 @@
       },
       {
         "year": 2026,
-        "citations": 737
+        "citations": 741
       }
     ]
   },
@@ -68,7 +68,7 @@
       "author": "JE Moore, MJ Purcaro, HE Pratt, CB Epstein, N Shoresh, J Adrian, T Kawli, ...",
       "publication": "Nature 583 (7818), 699-710, 2020",
       "cited_by": {
-        "value": 2590
+        "value": 2594
       },
       "year": "2020"
     },
@@ -178,7 +178,7 @@
       "author": "<strong>G Quinones-Valdez</strong>, K Amoah, X Xiao",
       "publication": "Nature Communications 16 (1), 9603, 2025",
       "cited_by": {
-        "value": 17
+        "value": 18
       },
       "year": "2025"
     },
