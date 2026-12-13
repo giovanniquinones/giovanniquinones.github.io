@@ -8,8 +8,8 @@
     "table": [
       {
         "citations": {
-          "all": 3392,
-          "since_2021": 3241
+          "all": 3410,
+          "since_2021": 3258
         }
       },
       {
@@ -44,7 +44,7 @@
       },
       {
         "year": 2023,
-        "citations": 491
+        "citations": 492
       },
       {
         "year": 2024,
@@ -52,11 +52,11 @@
       },
       {
         "year": 2025,
-        "citations": 598
+        "citations": 599
       },
       {
         "year": 2026,
-        "citations": 722
+        "citations": 737
       }
     ]
   },
@@ -68,7 +68,7 @@
       "author": "JE Moore, MJ Purcaro, HE Pratt, CB Epstein, N Shoresh, J Adrian, T Kawli, ...",
       "publication": "Nature 583 (7818), 699-710, 2020",
       "cited_by": {
-        "value": 2578
+        "value": 2590
       },
       "year": "2020"
     },
@@ -79,7 +79,7 @@
       "author": "MP Snyder, TR Gingeras, JE Moore, Z Weng, MB Gerstein, B Ren, ...",
       "publication": "Nature 583 (7818), 693-698, 2020",
       "cited_by": {
-        "value": 211
+        "value": 214
       },
       "year": "2020"
     },
@@ -145,7 +145,7 @@
       "author": "Z Liu, <strong>G Quinones-Valdez</strong>, T Fu, E Huang, M Choudhury, F Reese, ...",
       "publication": "Genome Biology 24 (1), 171, 2023",
       "cited_by": {
-        "value": 30
+        "value": 31
       },
       "year": "2023"
     },
@@ -178,7 +178,7 @@
       "author": "<strong>G Quinones-Valdez</strong>, K Amoah, X Xiao",
       "publication": "Nature Communications 16 (1), 9603, 2025",
       "cited_by": {
-        "value": 16
+        "value": 17
       },
       "year": "2025"
     },
@@ -200,7 +200,7 @@
       "author": "ENCODE Project Consortium",
       "publication": "bioRxiv, 2026",
       "cited_by": {
-        "value": 2
+        "value": 3
       },
       "year": "2026"
     },
