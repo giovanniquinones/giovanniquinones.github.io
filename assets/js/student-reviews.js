@@ -17,7 +17,8 @@
   let current = 0;
   let isPlaying = !reducedMotion;
   let timer;
-  const visibleCount = window.matchMedia("(max-width: 600px)").matches ? 3 : 4;
+  const visibleCount = 3;
+  const groupCount = Math.ceil(cards.length / visibleCount);
 
   carousel.classList.add("is-enhanced");
   controls.hidden = false;
@@ -30,21 +31,24 @@
       card.hidden = !isVisible;
       card.classList.toggle("is-current", offset === 0);
     });
-    count.textContent = String(current + 1);
-    progress.style.transform = `scaleX(${(current + 1) / cards.length})`;
-    progressBar.setAttribute("aria-valuenow", String(current + 1));
+    const groupNumber = Math.floor(current / visibleCount) + 1;
+    const groupEnd = Math.min(current + visibleCount, cards.length);
+    count.textContent = `${current + 1}–${groupEnd}`;
+    progress.style.transform = `scaleX(${groupNumber / groupCount})`;
+    progressBar.setAttribute("aria-valuemax", String(groupCount));
+    progressBar.setAttribute("aria-valuenow", String(groupNumber));
   };
 
   const stopTimer = () => window.clearInterval(timer);
   const startTimer = () => {
     stopTimer();
     if (isPlaying && !document.hidden && !carousel.matches(":hover") && !carousel.contains(document.activeElement)) {
-      timer = window.setInterval(() => show(current + 1), 7000);
+      timer = window.setInterval(() => show(current + visibleCount), 7000);
     }
   };
 
-  previous.addEventListener("click", () => show(current - 1));
-  next.addEventListener("click", () => show(current + 1));
+  previous.addEventListener("click", () => show(current - visibleCount));
+  next.addEventListener("click", () => show(current + visibleCount));
   toggle.addEventListener("click", () => {
     isPlaying = !isPlaying;
     toggle.setAttribute("aria-label", isPlaying ? "Pause automatic rotation" : "Resume automatic rotation");

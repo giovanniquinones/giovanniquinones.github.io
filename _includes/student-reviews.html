@@ -2,7 +2,7 @@
   <div class="student-reviews__intro">
     <p class="student-reviews__eyebrow"><span aria-hidden="true">✦</span> Student voices</p>
     <h2 id="student-reviews-title">Learning, in their words</h2>
-    <p>A hand-picked selection of 20 standout comments from student course evaluations. Shared anonymously, with gratitude.</p>
+    <p>A hand-picked selection of 30 standout comments from student course evaluations. Shared anonymously, with gratitude.</p>
   </div>
 
   <div class="student-reviews__carousel" data-review-carousel role="region" aria-roledescription="carousel" aria-label="Student course evaluation comments">
@@ -22,14 +22,14 @@
     </div>
 
     <div class="student-reviews__controls" data-review-controls hidden>
-      <button class="student-reviews__button" type="button" data-review-previous aria-label="Show previous comment">← <span>Previous</span></button>
+      <button class="student-reviews__button" type="button" data-review-previous aria-label="Show previous 3 comments">← <span>Previous 3</span></button>
       <div class="student-reviews__progress-wrap">
         <div class="student-reviews__count"><span data-review-count>1</span><span aria-hidden="true"> / </span><span>{{ site.data.teaching_reviews.size }}</span></div>
-        <div class="student-reviews__progress" role="progressbar" aria-label="Comment carousel progress" aria-valuemin="1" aria-valuemax="{{ site.data.teaching_reviews.size }}" aria-valuenow="1">
+        <div class="student-reviews__progress" role="progressbar" aria-label="Comment group progress" aria-valuemin="1" aria-valuemax="10" aria-valuenow="1">
           <span data-review-progress></span>
         </div>
       </div>
-      <button class="student-reviews__button" type="button" data-review-next aria-label="Show next comment"><span>Next</span> →</button>
+      <button class="student-reviews__button" type="button" data-review-next aria-label="Show next 3 comments"><span>Next 3</span> →</button>
       <button class="student-reviews__toggle" type="button" data-review-toggle aria-label="Pause automatic rotation">Ⅱ <span>Pause</span></button>
     </div>
   </div>

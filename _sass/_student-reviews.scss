@@ -218,7 +218,7 @@
 .student-reviews__carousel.is-enhanced {
   .student-reviews__stage {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 0.75em 0.9em;
     max-width: 62em;
   }
@@ -226,15 +226,20 @@
   .student-reviews__card {
     animation: review-arrive 300ms ease both;
 
-    &:nth-child(4n + 2) { animation-delay: 45ms; }
-    &:nth-child(4n + 3) { animation-delay: 90ms; }
-    &:nth-child(4n + 4) { animation-delay: 135ms; }
+    &:nth-child(3n + 2) { animation-delay: 45ms; }
+    &:nth-child(3n + 3) { animation-delay: 90ms; }
   }
 }
 
 @keyframes review-arrive {
   from { opacity: 0; transform: translateY(10px) rotate(-0.4deg); }
   to { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
+@media (max-width: 900px) {
+  .student-reviews__carousel.is-enhanced .student-reviews__stage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 600px) {

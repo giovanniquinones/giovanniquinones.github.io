@@ -98,3 +98,53 @@
   workshop: "Single-cell RNA-seq workshop"
   quote: >-
     I learned some great new QC visualizations, and also how to do some more advanced analysis. I also really appreciated the theory behind each of the steps, which is really critical and something I hadn't learned much about yet.
+- theme: Clear teaching
+  date: "2025-03-13"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    I liked how thorough he was and how clearly he said everything.
+- theme: Support
+  date: "2024-11-27"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    Very good, he takes the time to go over things with students if they miss it.
+- theme: Inclusive teaching
+  date: "2024-11-27"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    I am completely new to scRNA-seq analysis, so this was a great introductory overview.
+- theme: Clear materials
+  date: "2026-01-08"
+  workshop: "Intro to Unix & HPC workshop"
+  quote: >-
+    The slides were thorough and easy to understand.
+- theme: Clear materials
+  date: "2026-04-02"
+  workshop: "Intro to Unix & HPC workshop"
+  quote: >-
+    The slides were good: only key info and easy to follow.
+- theme: Learning
+  date: "2026-04-02"
+  workshop: "Intro to Unix & HPC workshop"
+  quote: >-
+    I am now very comfortable with using Unix, and started from not knowing anything about it.
+- theme: Learning
+  date: "2026-04-02"
+  workshop: "Intro to Unix & HPC workshop"
+  quote: >-
+    All I can say is that I truly learnt a lot. I’m definitely taking the next course to expand my Unix/Hoffman skills.
+- theme: Clear teaching
+  date: "2023-03-16"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    Thank you so much for your explanations! The slides were super helpful and very clear, thanks!
+- theme: Workshop
+  date: "2024-11-27"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    I thought this was an excellent and thorough workshop on the single-cell RNA sequencing pipeline, from data collection through analysis. This is the third workshop I’ve taken through QCBio this term, and Giovanni was by far the best instructor I’ve had. He walked us through the material and R code step by step and explained it very well!
+- theme: Workshop
+  date: "2023-12-07"
+  workshop: "Single-cell RNA-seq workshop"
+  quote: >-
+    Keep on doing it, I think it was very well thought, well explained and enough practical skills!
