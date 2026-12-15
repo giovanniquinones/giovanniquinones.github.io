@@ -93,9 +93,16 @@
     transform: scale(1.08);
   }
 
-  &--large { fill: #2f7167; font-size: 42px; }
-  &--medium { fill: #397c70; font-size: 27px; }
-  &--small { fill: #536871; font-size: 19px; }
+  &--large { font-size: 42px; }
+  &--medium { font-size: 27px; }
+  &--small { font-size: 19px; }
+
+  &--teal { fill: #2f7167; }
+  &--blue { fill: #426a9a; }
+  &--coral { fill: #c65e50; }
+  &--gold { fill: #a97919; }
+  &--purple { fill: #79609b; }
+  &--green { fill: #56804b; }
 }
 
 @keyframes cloud-word-appear {

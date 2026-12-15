@@ -1,110 +1,108 @@
-- word: explained
+- word: great
   count: 5
   size: large
-  x: 425
-  y: 115
-- word: analysis
-  count: 4
-  size: large
-  x: 500
-  y: 60
-- word: questions
-  count: 4
-  size: large
-  x: 150
-  y: 115
-- word: learned
-  count: 4
-  size: large
-  x: 390
-  y: 170
+  color: teal
+  x: 340
+  y: 90
 - word: helpful
   count: 4
   size: large
-  x: 165
-  y: 170
+  color: coral
+  x: 280
+  y: 160
+- word: good
+  count: 4
+  size: large
+  color: blue
+  x: 500
+  y: 160
+- word: best
+  count: 3
+  size: medium
+  color: purple
+  x: 400
+  y: 230
 - word: clear
   count: 3
   size: medium
-  x: 255
-  y: 225
-- word: clearly
-  count: 3
-  size: medium
-  x: 375
-  y: 275
-- word: code
-  count: 3
-  size: medium
-  x: 570
-  y: 170
+  color: green
+  x: 575
+  y: 230
 - word: easy
   count: 3
   size: medium
-  x: 580
-  y: 225
-- word: skills
-  count: 3
-  size: medium
-  x: 420
-  y: 225
-- word: slides
-  count: 3
-  size: medium
-  x: 210
-  y: 275
-- word: theory
-  count: 3
-  size: medium
+  color: gold
   x: 100
-  y: 225
+  y: 230
 - word: thorough
   count: 3
   size: medium
-  x: 305
-  y: 60
-- word: concepts
+  color: teal
+  x: 130
+  y: 300
+- word: excellent
   count: 2
-  size: small
-  x: 245
-  y: 320
-- word: explaining
-  count: 2
-  size: small
-  x: 675
-  y: 170
+  size: medium
+  color: coral
+  x: 120
+  y: 90
 - word: knowledgeable
   count: 2
   size: small
-  x: 620
-  y: 320
-- word: organized
+  color: blue
+  x: 680
+  y: 160
+- word: new
   count: 2
+  size: medium
+  color: purple
+  x: 280
+  y: 300
+- word: approachable
+  count: 1
   size: small
+  color: green
   x: 100
-  y: 320
-- word: pace
-  count: 2
+  y: 160
+- word: complicated
+  count: 1
   size: small
-  x: 535
-  y: 275
-- word: patient
-  count: 2
+  color: coral
+  x: 570
+  y: 300
+- word: exceptional
+  count: 1
   size: small
-  x: 80
-  y: 275
-- word: step
-  count: 2
+  color: blue
+  x: 240
+  y: 230
+- word: fantastic
+  count: 1
   size: small
-  x: 465
-  y: 320
-- word: line
-  count: 2
+  color: purple
+  x: 430
+  y: 300
+- word: informative
+  count: 1
   size: small
-  x: 370
-  y: 320
-- word: unix
-  count: 2
+  color: teal
+  x: 560
+  y: 90
+- word: practical
+  count: 1
   size: small
-  x: 665
-  y: 275
+  color: green
+  x: 700
+  y: 300
+- word: prior
+  count: 1
+  size: small
+  color: gold
+  x: 690
+  y: 90
+- word: supportive
+  count: 1
+  size: small
+  color: gold
+  x: 700
+  y: 230
