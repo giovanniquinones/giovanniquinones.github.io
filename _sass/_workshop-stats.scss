@@ -1,0 +1,119 @@
+/* Workshop evaluation summaries */
+.workshop-stats {
+  margin: 3em 0;
+  padding: clamp(1.5em, 4vw, 3em);
+  border: 1px solid rgba(38, 67, 78, 0.12);
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f3f8f7, #f8f7f1);
+  box-shadow: 0 16px 42px rgba(28, 54, 64, 0.08);
+  color: #29434e;
+}
+
+.workshop-stats__intro {
+  margin-bottom: 1.5em;
+  text-align: center;
+
+  h2 {
+    margin: 0.15em 0 0.45em;
+    padding: 0;
+    border: 0;
+    color: #233d49;
+  }
+
+  p:last-child { margin-bottom: 0; color: #536871; }
+}
+
+.workshop-stats__eyebrow {
+  margin: 0;
+  color: #397c70;
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.workshop-stats__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1em;
+}
+
+.workshop-stats__card {
+  min-width: 0;
+  padding: 1.3em;
+  border: 1px solid rgba(38, 67, 78, 0.12);
+  border-radius: 14px;
+  background: #fffefb;
+
+  h3 {
+    margin: 0 0 1em;
+    color: #233d49;
+    font-size: 1.05em;
+    line-height: 1.35;
+  }
+
+  h4 {
+    margin: 0 0 0.8em;
+    color: #536871;
+    font-size: 0.75em;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
+
+.workshop-stats__bars {
+  display: grid;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.72em;
+
+  li {
+    display: grid;
+    grid-template-columns: 7em minmax(0, 1fr) 2em;
+    align-items: center;
+    gap: 0.55em;
+  }
+
+  strong { text-align: right; font-variant-numeric: tabular-nums; }
+}
+
+.workshop-stats__track {
+  height: 0.65em;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #e8f0ed;
+
+  span { display: block; height: 100%; border-radius: inherit; background: #397c70; }
+}
+
+.workshop-stats__assessment {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 1.5em;
+  padding-top: 1.2em;
+  border-top: 1px solid #e6eeeb;
+
+  h4 { margin-bottom: 0.2em; }
+  p { margin: 0; }
+}
+
+.workshop-stats__pie {
+  flex: 0 0 4.5em;
+  width: 4.5em;
+  height: 4.5em;
+  border-radius: 50%;
+}
+
+.workshop-stats__percent { color: #2f7167; font-size: 1.45em; font-weight: 700; }
+.workshop-stats__legend, .workshop-stats__sample { color: #536871; font-size: 0.7em; }
+.workshop-stats__key { display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.2em; border-radius: 50%; }
+.workshop-stats__key--yes { background: #397c70; }
+.workshop-stats__key--no { margin-left: 0.5em; background: #e1ae55; }
+.workshop-stats__note { margin: 1.25em 0 0; color: #536871; font-size: 0.72em; line-height: 1.5; }
+
+@media (max-width: 900px) {
+  .workshop-stats__grid { grid-template-columns: 1fr; }
+}

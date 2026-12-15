@@ -1,0 +1,40 @@
+<section class="workshop-stats" aria-labelledby="workshop-stats-title">
+  <div class="workshop-stats__intro">
+    <p class="workshop-stats__eyebrow">Teaching by the numbers</p>
+    <h2 id="workshop-stats-title">Workshop feedback at a glance</h2>
+    <p>Evaluation responses by quarter and whether respondents would recommend each workshop.</p>
+  </div>
+
+  <div class="workshop-stats__grid">
+    {% for workshop in site.data.workshop_stats %}
+      {% assign max_responses = workshop.quarters | map: 'responses' | sort | last %}
+      {% assign recommendation_total = workshop.recommend_yes | plus: workshop.recommend_no %}
+      {% assign recommend_percent = workshop.recommend_yes | times: 100.0 | divided_by: recommendation_total | round: 1 %}
+      <article class="workshop-stats__card">
+        <h3>{{ workshop.name | escape }}</h3>
+        <h4>Evaluation responses by quarter</h4>
+        <ul class="workshop-stats__bars" aria-label="Evaluation responses by quarter">
+          {% for quarter in workshop.quarters %}
+            {% assign bar_width = quarter.responses | times: 100.0 | divided_by: max_responses %}
+            <li>
+              <span class="workshop-stats__quarter">{{ quarter.label | escape }}</span>
+              <span class="workshop-stats__track" aria-hidden="true"><span style="width: {{ bar_width }}%"></span></span>
+              <strong>{{ quarter.responses }}</strong>
+            </li>
+          {% endfor %}
+        </ul>
+
+        <div class="workshop-stats__assessment">
+          <div class="workshop-stats__pie" style="background: conic-gradient(#397c70 0 {{ recommend_percent }}%, #e1ae55 {{ recommend_percent }}% 100%)" aria-hidden="true"></div>
+          <div>
+            <h4>Would recommend</h4>
+            <p class="workshop-stats__percent">{{ recommend_percent }}%</p>
+            <p class="workshop-stats__legend"><span class="workshop-stats__key workshop-stats__key--yes" aria-hidden="true"></span> Yes: {{ workshop.recommend_yes }} <span class="workshop-stats__key workshop-stats__key--no" aria-hidden="true"></span> No: {{ workshop.recommend_no }}</p>
+            <p class="workshop-stats__sample">{{ recommendation_total }} responses</p>
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+  <p class="workshop-stats__note">Source: available workshop evaluation surveys. Response counts are not enrollment or attendance counts; only quarters with survey data are shown. Recommendations reflect responses to “Would you recommend this workshop to someone else?” rather than an overall rating.</p>
+</section>
