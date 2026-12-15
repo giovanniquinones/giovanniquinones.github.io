@@ -1,66 +1,110 @@
 - word: explained
   count: 5
   size: large
+  x: 425
+  y: 115
 - word: analysis
   count: 4
   size: large
+  x: 500
+  y: 60
 - word: questions
   count: 4
   size: large
+  x: 150
+  y: 115
 - word: learned
   count: 4
   size: large
+  x: 390
+  y: 170
 - word: helpful
   count: 4
   size: large
+  x: 165
+  y: 170
 - word: clear
   count: 3
   size: medium
+  x: 255
+  y: 225
 - word: clearly
   count: 3
   size: medium
+  x: 375
+  y: 275
 - word: code
   count: 3
   size: medium
+  x: 570
+  y: 170
 - word: easy
   count: 3
   size: medium
+  x: 580
+  y: 225
 - word: skills
   count: 3
   size: medium
+  x: 420
+  y: 225
 - word: slides
   count: 3
   size: medium
+  x: 210
+  y: 275
 - word: theory
   count: 3
   size: medium
+  x: 100
+  y: 225
 - word: thorough
   count: 3
   size: medium
+  x: 305
+  y: 60
 - word: concepts
   count: 2
   size: small
+  x: 245
+  y: 320
 - word: explaining
   count: 2
   size: small
+  x: 675
+  y: 170
 - word: knowledgeable
   count: 2
   size: small
+  x: 620
+  y: 320
 - word: organized
   count: 2
   size: small
+  x: 100
+  y: 320
 - word: pace
   count: 2
   size: small
+  x: 535
+  y: 275
 - word: patient
   count: 2
   size: small
+  x: 80
+  y: 275
 - word: step
   count: 2
   size: small
+  x: 465
+  y: 320
 - word: line
   count: 2
   size: small
+  x: 370
+  y: 320
 - word: unix
   count: 2
   size: small
+  x: 665
+  y: 275

@@ -8,11 +8,14 @@
   <div class="student-reviews__word-cloud" aria-labelledby="student-reviews-cloud-title">
     <h3 id="student-reviews-cloud-title">What students highlight</h3>
     <p class="student-reviews__cloud-note">Most-used descriptive words in the comments below; common filler words and articles are omitted.</p>
-    <ul class="student-reviews__cloud-list" aria-label="Common words in student evaluations">
+    <svg class="student-reviews__cloud-visual" viewBox="0 0 760 350" aria-hidden="true" focusable="false">
       {% for word in site.data.teaching_word_cloud %}
-      <li class="student-reviews__cloud-word student-reviews__cloud-word--{{ word.size }}" title="{{ word.count }} mentions">
-        {{ word.word | escape }}<span aria-hidden="true">{{ word.count }}</span>
-      </li>
+      <text class="student-reviews__cloud-word student-reviews__cloud-word--{{ word.size }}" x="{{ word.x }}" y="{{ word.y }}" text-anchor="middle" style="--word-order: {{ forloop.index0 }}"><title>{{ word.word | escape }}: {{ word.count }} mentions</title>{{ word.word | escape }}</text>
+      {% endfor %}
+    </svg>
+    <ul class="visually-hidden" aria-label="Common words and their counts in student evaluations">
+      {% for word in site.data.teaching_word_cloud %}
+      <li>{{ word.word | escape }}: {{ word.count }} mentions</li>
       {% endfor %}
     </ul>
   </div>
