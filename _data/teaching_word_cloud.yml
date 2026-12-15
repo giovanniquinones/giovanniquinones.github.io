@@ -1,108 +1,108 @@
 - word: great
   count: 5
-  size: large
+  size: hero
   color: teal
-  x: 340
-  y: 90
+  x: 380
+  y: 85
 - word: helpful
   count: 4
   size: large
   color: coral
-  x: 280
-  y: 160
+  x: 270
+  y: 155
 - word: good
   count: 4
   size: large
   color: blue
-  x: 500
-  y: 160
+  x: 495
+  y: 155
 - word: best
   count: 3
   size: medium
   color: purple
-  x: 400
-  y: 230
+  x: 355
+  y: 225
 - word: clear
   count: 3
   size: medium
   color: green
-  x: 575
-  y: 230
+  x: 535
+  y: 225
 - word: easy
   count: 3
   size: medium
   color: gold
-  x: 100
-  y: 230
+  x: 185
+  y: 225
 - word: thorough
   count: 3
   size: medium
   color: teal
-  x: 130
-  y: 300
+  x: 385
+  y: 295
 - word: excellent
   count: 2
-  size: medium
+  size: small
   color: coral
-  x: 120
-  y: 90
+  x: 175
+  y: 85
 - word: knowledgeable
   count: 2
   size: small
   color: blue
-  x: 680
-  y: 160
+  x: 610
+  y: 85
 - word: new
   count: 2
-  size: medium
+  size: small
   color: purple
-  x: 280
-  y: 300
+  x: 620
+  y: 295
 - word: approachable
   count: 1
-  size: small
+  size: tiny
   color: green
-  x: 100
-  y: 160
+  x: 650
+  y: 225
 - word: complicated
   count: 1
-  size: small
+  size: tiny
   color: coral
-  x: 570
-  y: 300
+  x: 200
+  y: 355
 - word: exceptional
   count: 1
-  size: small
+  size: tiny
   color: blue
-  x: 240
-  y: 230
+  x: 195
+  y: 295
 - word: fantastic
   count: 1
-  size: small
+  size: tiny
   color: purple
-  x: 430
-  y: 300
+  x: 545
+  y: 295
 - word: informative
   count: 1
-  size: small
+  size: tiny
   color: teal
-  x: 560
-  y: 90
+  x: 355
+  y: 355
 - word: practical
   count: 1
-  size: small
+  size: tiny
   color: green
-  x: 700
-  y: 300
+  x: 500
+  y: 355
 - word: prior
   count: 1
-  size: small
+  size: tiny
   color: gold
-  x: 690
-  y: 90
+  x: 635
+  y: 155
 - word: supportive
   count: 1
-  size: small
+  size: tiny
   color: gold
-  x: 700
-  y: 230
+  x: 645
+  y: 355

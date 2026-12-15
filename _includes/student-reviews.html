@@ -8,7 +8,7 @@
   <div class="student-reviews__word-cloud" aria-labelledby="student-reviews-cloud-title">
     <h3 id="student-reviews-cloud-title">Words students use</h3>
     <p class="student-reviews__cloud-note">Frequently used adjectives from the comments below; articles and filler words are omitted.</p>
-    <svg class="student-reviews__cloud-visual" viewBox="0 0 760 350" aria-hidden="true" focusable="false">
+    <svg class="student-reviews__cloud-visual" viewBox="0 0 760 400" aria-hidden="true" focusable="false">
       {% for word in site.data.teaching_word_cloud %}
       <text class="student-reviews__cloud-word student-reviews__cloud-word--{{ word.size }} student-reviews__cloud-word--{{ word.color }}" x="{{ word.x }}" y="{{ word.y }}" text-anchor="middle" style="--word-order: {{ forloop.index0 }}"><title>{{ word.word | escape }}: {{ word.count }} mentions</title>{{ word.word | escape }}</text>
       {% endfor %}
