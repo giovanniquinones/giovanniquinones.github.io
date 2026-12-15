@@ -5,6 +5,18 @@
     <p>Selected comments from student course evaluations. Shared anonymously, with gratitude.</p>
   </div>
 
+  <div class="student-reviews__word-cloud" aria-labelledby="student-reviews-cloud-title">
+    <h3 id="student-reviews-cloud-title">What students highlight</h3>
+    <p class="student-reviews__cloud-note">Most-used descriptive words in the comments below; common filler words and articles are omitted.</p>
+    <ul class="student-reviews__cloud-list" aria-label="Common words in student evaluations">
+      {% for word in site.data.teaching_word_cloud %}
+      <li class="student-reviews__cloud-word student-reviews__cloud-word--{{ word.size }}" title="{{ word.count }} mentions">
+        {{ word.word | escape }}<span aria-hidden="true">{{ word.count }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+
   <div class="student-reviews__carousel" data-review-carousel role="region" aria-roledescription="carousel" aria-label="Student course evaluation comments">
     <div class="student-reviews__stage" data-review-stage aria-live="polite" aria-atomic="true">
       {% for review in site.data.teaching_reviews %}
