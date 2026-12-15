@@ -34,7 +34,6 @@
 
 .workshop-stats__grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1em;
 }
 
@@ -61,9 +60,17 @@
   }
 }
 
+.workshop-stats__charts {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11em;
+  gap: 2em;
+}
+
+.workshop-stats__bar-chart { min-width: 0; }
+
 .workshop-stats__bars {
   display: grid;
-  gap: 0.5em;
+  gap: 0.6em;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -80,40 +87,61 @@
 }
 
 .workshop-stats__track {
-  height: 0.65em;
+  height: 1.15em;
   overflow: hidden;
-  border-radius: 99px;
+  border-radius: 3px;
   background: #e8f0ed;
 
-  span { display: block; height: 100%; border-radius: inherit; background: #397c70; }
+  span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #397c70, #55a18f); }
+}
+
+.workshop-stats__axis {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.45em 2.55em 0 7.55em;
+  padding-top: 0.35em;
+  border-top: 1px solid #c5d5d0;
+  color: #536871;
+  font-size: 0.72em;
 }
 
 .workshop-stats__assessment {
-  display: flex;
-  align-items: center;
-  gap: 1em;
-  margin-top: 1.5em;
-  padding-top: 1.2em;
-  border-top: 1px solid #e6eeeb;
+  text-align: center;
 
-  h4 { margin-bottom: 0.2em; }
+  h4 { margin-bottom: 0.8em; }
   p { margin: 0; }
 }
 
 .workshop-stats__pie {
-  flex: 0 0 4.5em;
-  width: 4.5em;
-  height: 4.5em;
+  display: grid;
+  place-items: center;
+  width: 7em;
+  height: 7em;
+  margin: 0 auto 0.7em;
   border-radius: 50%;
 }
 
-.workshop-stats__percent { color: #2f7167; font-size: 1.45em; font-weight: 700; }
+.workshop-stats__percent {
+  display: grid;
+  align-content: center;
+  width: 4.6em;
+  height: 4.6em;
+  border-radius: 50%;
+  background: #fffefb;
+  color: #2f7167;
+  font-size: 1em;
+  font-weight: 700;
+  line-height: 1.1;
+
+  small { font-size: 0.7em; font-weight: 400; }
+}
 .workshop-stats__legend, .workshop-stats__sample { color: #536871; font-size: 0.7em; }
 .workshop-stats__key { display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.2em; border-radius: 50%; }
 .workshop-stats__key--yes { background: #397c70; }
 .workshop-stats__key--no { margin-left: 0.5em; background: #e1ae55; }
 .workshop-stats__note { margin: 1.25em 0 0; color: #536871; font-size: 0.72em; line-height: 1.5; }
 
-@media (max-width: 900px) {
-  .workshop-stats__grid { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
+  .workshop-stats__charts { grid-template-columns: 1fr; gap: 1.5em; }
+  .workshop-stats__assessment { padding-top: 1.2em; border-top: 1px solid #e6eeeb; }
 }
